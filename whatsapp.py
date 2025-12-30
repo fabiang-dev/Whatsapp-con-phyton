@@ -20,7 +20,9 @@ for nombre, numero in contactos.items():
         mensaje, 
         envio.hour, 
         envio.minute,
-        40
+        40,
+        True,
+        2       # Probar si funciona para cerrar la ventanilla
     )
     envio += timedelta(minutes=1)
     
